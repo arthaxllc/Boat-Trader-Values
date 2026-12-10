@@ -2,7 +2,7 @@
 
 ## Purpose and layout
 
-This repository contains a Safari Web Extension and its macOS app wrapper. The extension source is under `extension/`; the Xcode project is `Boat Trader Values.xcodeproj`.
+This repository contains a Safari Web Extension and its macOS app wrapper. The extension source is under `extension/`; the Xcode project is `Boat Trader Values/Boat Trader Values.xcodeproj`, which bundles its own identical copy of the extension from `Boat Trader Values/Boat Trader Values Extension/Resources/`. Keep the two copies in sync.
 
 ## Supported platform and commands
 
